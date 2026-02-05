@@ -47,6 +47,18 @@ web_modules/
 # TypeScript cache
 *.tsbuildinfo
 
+# TypeScript compiled output in src directory
+src/**/*.js
+src/**/*.d.ts
+src/**/*.js.map
+src/**/*.d.ts.map
+
+# Config file compilation artifacts
+vite.config.js
+vite.config.d.ts
+vite.config.js.map
+vite.config.d.ts.map
+
 # Optional npm cache directory
 .npm
 
